@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>저녁 메뉴 추천 챗봇</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="api-status"></div>
+      <div class="container">
+        <h1>🍽️ 저녁 메뉴 추천 챗봇</h1>
+        <div id="chat-container">
+          <div id="messages"></div>
+          <div id="input-area">
+            <input 
+              type="text" 
+              id="user-input" 
+              placeholder="오늘 저녁 뭐 먹을까요? 예: 한식 추천해줘, 오늘은 피자가 땡겨..."
+              autocomplete="off"
+            />
+            <button id="send-btn">전송</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
